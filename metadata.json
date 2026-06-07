@@ -1,0 +1,6 @@
+{
+  "name": "Stock Maison",
+  "description": "Gestion intelligente et locale de l'inventaire des consommables de la maison avec scan de codes-barres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
